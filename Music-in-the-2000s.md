@@ -1,6 +1,5 @@
 Music Evolution
-		
-                        The evolution of the Music Industry in the 21st century`
+		The evolution of the Music Industry in the 21st century
 	Music is the most accessible commodity of entertainment in the world. We can hear songs everywhere from Asia to Europe. Meanwhile, some aspiring artists can post or upload content to streaming services to gain exposure and a following. The music industry view upon streaming has come a long way since the great Napster upheavel of 2000s. However, the shift to digital may have screwed over popular artist from the industry in favor of profit. Although, the industry has reaped the expansive of capitol of the industry; the artist has become less important.(Hauteville, 2016) 
 
 (Grammy, 2018)
